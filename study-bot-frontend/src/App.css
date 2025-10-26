@@ -1,0 +1,42 @@
+/* --- ADD THIS TO THE END OF src/App.css --- */
+
+.quiz-container {
+  margin-top: 30px;
+  width: 80%;
+  max-width: 800px;
+  background-color: #3b4049;
+  border-radius: 8px;
+  padding: 10px 30px 30px 30px;
+  text-align: left;
+}
+
+.question-block {
+  border-bottom: 1px solid #525964;
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+}
+
+.question-block:last-child {
+  border-bottom: none; /* No border on the last question */
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.question-block h3 {
+  color: #61dafb; /* Light blue for the question */
+  font-size: 1.2rem;
+}
+
+.question-block ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.question-block li {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.question-block strong {
+  color: #8aff8a; /* Green for the answer */
+}
